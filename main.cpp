@@ -50,7 +50,7 @@ void setup() {
   // put your setup code here, to run once:
 
   Serial.begin(115200);
-  Serial.println("Starting Multi-Stepper Test...");
+  Serial.println("Starting Rover...");
 
   pinMode(TRIG, OUTPUT);
   pinMode(ECHO, INPUT);
