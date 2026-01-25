@@ -1,6 +1,6 @@
 # 🏎️ ESP32 Maze Solving Rover
 
-![Rover Image](<img width="860" height="652" alt="image" src="https://github.com/user-attachments/assets/f8392239-3be3-4a5f-9a15-31d02830a753" />)
+<img src="https://github.com/user-attachments/assets/f8392239-3be3-4a5f-9a15-31d02830a753" width="860" alt="Rover Image">
 
 ##  Description
 
