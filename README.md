@@ -54,4 +54,4 @@ Follow these steps to setup and run the rover:
 
 ### 5. RUN
 * Click the **Upload** arrow in PlatformIO to flash the code to your ESP32.
-* The rover will start the "Multi-Stepper Test" immediately.
+* The rover will start!
